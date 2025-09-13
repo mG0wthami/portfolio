@@ -1,0 +1,71 @@
+  /* CSS Starts */
+
+/* Apply gradient background to every page */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background: linear-gradient(135deg, #e0f7fa, #ffffff); 
+    /* light teal to white gradient */
+    background-attachment: fixed; /* background stays while scrolling */
+  }
+  
+  /* Elegant card-like content area */
+  section {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.9); /* translucent white box */
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+  
+  /* Header styling */
+  header {
+    background: linear-gradient(90deg, #af9e4c, #2e727d); /* green gradient */
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+  }
+  
+  nav {
+    margin-top: 10px;
+  }
+  
+  nav a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Footer */
+  footer {
+    background: #2e2e2e;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+  }
+  
+  /* Headings */
+  h1, h2 {
+    color: hwb(204 18% 51%); /* elegant dark green */
+  }
+  
+  /* Lists */
+  ul {
+    list-style: square inside;
+  }
+  
+  /* CSS Ends */
+  
